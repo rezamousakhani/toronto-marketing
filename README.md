@@ -186,12 +186,6 @@ This template includes `AI_RULES.md` which provides guidance for AI assistants w
 vercel
 ```
 
-### Other Platforms
-
-1. Build the project: `pnpm build`
-2. Start the server: `pnpm start`
-3. Ensure Node.js 18+ is available
-
 ## 📝 License
 
 MIT - Use this template for any project!
