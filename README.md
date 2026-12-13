@@ -105,7 +105,7 @@ export const metadata = {
 };
 
 export default function Page() {
-  return <div>Your content</div>;
+  return <div>this is your content</div>;
 }
 ```
 
