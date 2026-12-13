@@ -45,6 +45,15 @@
 - **Production Build**: <30 seconds
 - **First Load JS**: ~75kB
 
+## Prerequisites
+
+Before getting started, make sure you have:
+
+- Node.js installed
+- npm or yarn package manager
+- Git installed
+- A code editor such as VS Code
+
 ## 🏃‍♂️ Quick Start
 
 ```bash
